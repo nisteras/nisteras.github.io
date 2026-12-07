@@ -36,9 +36,10 @@ html{scroll-behavior:smooth}
 body{font-family:-apple-system,'Segoe UI',Arial,sans-serif;background:linear-gradient(180deg,#eef1f6 0%,#e4e8ef 100%);color:#22262e;margin:0;padding:0 10px}
 .wrap{max-width:1100px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 8px 30px rgba(30,40,60,.12);padding:32px 40px}
 
-/* НОВАЯ ВЕРСТКА: Две колонки */
+/* ВЕРСТКА: Текст слева, Инфобокс справа */
 .layout {
     display: flex;
+    flex-direction: row; /* Текст идет первым, инфобокс вторым */
     gap: 35px;
     align-items: flex-start;
 }
@@ -55,7 +56,7 @@ body{font-family:-apple-system,'Segoe UI',Arial,sans-serif;background:linear-gra
 h2{font-family:Georgia,serif;border-bottom:2px solid #31456e;padding-bottom:6px;margin-top:34px;font-weight:400;font-size:24px}
 h3{font-family:Georgia,serif;margin-bottom:6px;font-size:19px;color:#1f2a44}
 
-/* ИНФОБОКС больше не использует float */
+/* ИНФОБОКС */
 .infobox{border:1px solid #cfd6e0;background:#f7f9fc;border-radius:10px;padding:14px;width:290px;flex-shrink:0;font-size:13px;margin-top:4px}
 .infobox img{width:100%;border-radius:8px;border:1px solid #cfd6e0}
 .infobox .cap{text-align:center;font-family:Georgia,serif;font-size:14px;margin:6px 0 8px}
@@ -89,7 +90,7 @@ footer{margin-top:36px;border-top:1px solid #cfd6e0;padding-top:14px;font-size:1
 
 @media(max-width:900px){
     .layout { flex-direction: column; }
-    /* На мобильных фото встает на первое место */
+    /* На мобильных фото встает на первое место (сверху) */
     .infobox { order: -1; width: 100%; max-width: 340px; margin: 0 auto 20px; }
     .wrap { padding: 20px; }
     .hero h1 { font-size: 26px; }
@@ -112,24 +113,6 @@ footer{margin-top:36px;border-top:1px solid #cfd6e0;padding-top:14px;font-size:1
 
 <!-- НАЧАЛО ДВУХ КОЛОНОК -->
 <div class="layout">
-
-    <!-- ИНФОБОКС (справа) -->
-    <div class="infobox">
-        <img src="portrait.jpg" alt="Алла Смирнова-Колбасова">
-        <div class="cap">Алла, 2024 год</div>
-        <table>
-        <tr><th>Полное имя</th><td>Алла Анатольевна Смирнова-Колбасова (урожд. Патрашкова)</td></tr>
-        <tr><th>Дата рождения</th><td>8 сентября 1984</td></tr>
-        <tr><th>Место рождения</th><td>Орехово-Зуево, СССР</td></tr>
-        <tr><th>Гражданство</th><td>Россия</td></tr>
-        <tr><th>Род деятельности</th><td>мастер маникюра, педикюра, лашмейкер, бровист; публицист; предприниматель (в прошлом); музыкант, поэт</td></tr>
-        <tr><th>Годы активности</th><td>2005 — настоящее время</td></tr>
-        <tr><th>Известна как</th><td>nisteras, kowomaga3, wowdoom, Алла Тихомирова</td></tr>
-        <tr><th>Родители</th><td>Анатолий Патрашков, Любовь Патрашкова (Парфилова)</td></tr>
-        <tr><th>Дети</th><td>Диана, Данила</td></tr>
-        <tr><th>Фамилия</th><td>Смирнова-Колбасова</td></tr>
-        </table>
-    </div>
 
     <!-- ОСНОВНОЙ ТЕКСТ (слева) -->
     <div class="main-content">
@@ -377,6 +360,24 @@ footer{margin-top:36px;border-top:1px solid #cfd6e0;padding-top:14px;font-size:1
         </p>
 
     </div> <!-- КОНЕЦ MAIN-CONTENT -->
+
+    <!-- ИНФОБОКС (справа) -->
+    <div class="infobox">
+        <img src="portrait.jpg" alt="Алла Смирнова-Колбасова">
+        <div class="cap">Алла, 2024 год</div>
+        <table>
+        <tr><th>Полное имя</th><td>Алла Анатольевна Смирнова-Колбасова (урожд. Патрашкова)</td></tr>
+        <tr><th>Дата рождения</th><td>8 сентября 1984</td></tr>
+        <tr><th>Место рождения</th><td>Орехово-Зуево, СССР</td></tr>
+        <tr><th>Гражданство</th><td>Россия</td></tr>
+        <tr><th>Род деятельности</th><td>мастер маникюра, педикюра, лашмейкер, бровист; публицист; предприниматель (в прошлом); музыкант, поэт</td></tr>
+        <tr><th>Годы активности</th><td>2005 — настоящее время</td></tr>
+        <tr><th>Известна как</th><td>nisteras, kowomaga3, wowdoom, Алла Тихомирова</td></tr>
+        <tr><th>Родители</th><td>Анатолий Патрашков, Любовь Патрашкова (Парфилова)</td></tr>
+        <tr><th>Дети</th><td>Диана, Данила</td></tr>
+        <tr><th>Фамилия</th><td>Смирнова-Колбасова</td></tr>
+        </table>
+    </div>
 
 </div> <!-- КОНЕЦ LAYOUT -->
 
