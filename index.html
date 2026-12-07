@@ -34,14 +34,15 @@
 <style>
 html{scroll-behavior:smooth}
 body{font-family:-apple-system,'Segoe UI',Arial,sans-serif;background:linear-gradient(180deg,#eef1f6 0%,#e4e8ef 100%);color:#22262e;margin:0;padding:0 10px}
-.wrap{max-width:980px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 8px 30px rgba(30,40,60,.12);padding:32px}
+/* УВЕЛИЧЕНА ШИРИНА КОНТЕЙНЕРА ДЛЯ ШИРОКИХ ЭКРАНОВ */
+.wrap{max-width:1150px;margin:24px auto;background:#fff;border-radius:12px;box-shadow:0 8px 30px rgba(30,40,60,.12);padding:32px 48px}
 .hero{background:linear-gradient(135deg,#1f2a44 0%,#31456e 60%,#4b6ea9 100%);border-radius:10px;color:#fff;padding:26px 28px;margin-bottom:24px}
 .hero h1{font-family:Georgia,serif;font-weight:400;margin:6px 0 8px;font-size:32px;border:0}
 .hero p{margin:0;color:#cdd9ee;font-size:15px}
 .tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:3px 12px;font-size:12px;margin:0 6px 6px 0;color:#e8eefb}
 h2{font-family:Georgia,serif;border-bottom:2px solid #31456e;padding-bottom:6px;margin-top:34px;font-weight:400;font-size:24px}
 h3{font-family:Georgia,serif;margin-bottom:6px;font-size:19px;color:#1f2a44}
-.infobox{float:right;border:1px solid #cfd6e0;background:#f7f9fc;border-radius:10px;padding:14px;width:260px;margin:4px 0 18px 22px;font-size:13px}
+.infobox{float:right;border:1px solid #cfd6e0;background:#f7f9fc;border-radius:10px;padding:14px;width:280px;margin:4px 0 18px 22px;font-size:13px}
 .infobox img{width:100%;border-radius:8px;border:1px solid #cfd6e0}
 .infobox .cap{text-align:center;font-family:Georgia,serif;font-size:14px;margin:6px 0 8px}
 .infobox th{text-align:left;vertical-align:top;padding:3px 8px 3px 0;color:#5a6472;white-space:nowrap}
@@ -59,19 +60,20 @@ table.online td{padding:8px;border:1px solid #cfd6e0}
 ul{line-height:1.6}
 p{line-height:1.65}
 .note{font-size:13px;color:#5a6472}
-.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:14px}
 .certs figure{margin:0}
 .certs img{width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #cfd6e0}
 .certs figcaption{font-size:11px;color:#5a6472;text-align:center;margin-top:4px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
 .gal figure{margin:0}
 .gal img{width:100%;height:220px;object-fit:cover;border-radius:8px;border:1px solid #cfd6e0;background:#fff}
 .gal figcaption{font-size:11px;color:#5a6472;text-align:center;margin-top:4px}
 .top-btn{position:fixed;right:18px;bottom:18px;background:#2b4d8f;color:#fff;text-decoration:none;border-radius:50%;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:20px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 footer{margin-top:36px;border-top:1px solid #cfd6e0;padding-top:14px;font-size:13px;color:#5a6472}
 .clear{clear:both}
-@media(max-width:640px){
-.infobox{float:none;margin:0 auto 18px}
+@media(max-width:768px){
+.wrap{padding:20px 15px}
+.infobox{float:none;margin:0 auto 18px;width:100%;max-width:320px}
 .hero h1{font-size:26px}
 table.online,table.online tbody,table.online tr,table.online td{display:block;width:100%}
 table.online tr.head{display:none}
@@ -349,7 +351,8 @@ table.online td::before{content:attr(data-label)": ";font-weight:bold;color:#5a6
 
 <p style="margin-top:18px"><b>Смотреть:</b>
 <a class="btn" href="https://m.vk.ru/nisteras" target="_blank">ВКонтакте</a>
-<a class="btn" href="https://m.vk.ru/poteryashkadubna" target="_blank">Потеряшка Дубна</a>
+<!-- ИСПРАВЛЕНА ССЫЛКА НА ПОТЕРЯШКУ -->
+<a class="btn" href="https://m.vk.ru/potiryahkadubna" target="_blank">Потеряшка Дубна</a>
 <a class="btn" href="https://m.vk.ru/k13_knives" target="_blank">К13</a>
 <a class="btn" href="https://m.vk.ru/elementa_san" target="_blank">Элитные сантехники</a>
 </p>
